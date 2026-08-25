@@ -1,0 +1,28 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local data / secrets
+.env
+.data/
+.chroma/
+*.sqlite3
+*.log
+*.bak
+
+# Generated build artifacts (regenerate via scripts/smoke_*.py)
+/data/
+
+# Tool caches
+.pytest_cache/
+.ruff_cache/
+
+# OS
+.DS_Store

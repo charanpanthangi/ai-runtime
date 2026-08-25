@@ -1,0 +1,57 @@
+[project]
+name = "ai-runtime-demo"
+version = "0.1.0"
+description = "Beyond the LLM: Engineering the AI Runtime — Kicks Conference 2026 demo"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    # UI / API
+    "streamlit>=1.38",
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.32",
+    # Agent harness
+    "langgraph>=0.2.45",
+    "langchain-core>=0.3.15",
+    # Local LLM inference
+    "ollama>=0.3.3",
+    "mlx>=0.19; sys_platform == 'darwin'",
+    "mlx-lm>=0.19; sys_platform == 'darwin'",
+    # Knowledge / retrieval
+    "chromadb>=0.5.18",
+    "networkx>=3.4",
+    "gitpython>=3.1.43",
+    # Memory
+    "aiosqlite>=0.20",
+    # Structured outputs
+    "pydantic>=2.9",
+    # Agent-to-tool / agent-to-agent
+    "mcp>=1.1.0",
+    "a2a-sdk>=0.1.0",
+    # Computer use
+    "playwright>=1.48",
+    # Testing
+    "pytest>=8.3",
+    "pytest-asyncio>=0.24",
+    # Observability
+    "opentelemetry-api>=1.27",
+    "opentelemetry-sdk>=1.27",
+    "opentelemetry-exporter-otlp>=1.27",
+    "arize-phoenix>=6.1",
+    "openinference-instrumentation-langchain>=0.1.29",
+    "pyyaml>=6.0.3",
+    "httpx>=0.28.1",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.7",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+
+[tool.uv]
+package = false
+native-tls = true
+python-preference = "only-system"

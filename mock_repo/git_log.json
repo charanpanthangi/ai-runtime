@@ -1,0 +1,52 @@
+[
+  {
+    "commit": "a1b2c3d",
+    "author": "Priya Natarajan <priya@example.com>",
+    "date": "2026-08-23T16:42:00Z",
+    "message": "feat: add issued_at validation to TokenValidator",
+    "files_changed": [
+      "src/auth/token_validator.py"
+    ]
+  },
+  {
+    "commit": "e4f5a6b",
+    "author": "Priya Natarajan <priya@example.com>",
+    "date": "2026-08-22T11:05:00Z",
+    "message": "test: add unit tests for UserRepository",
+    "files_changed": [
+      "tests/test_user_repository.py"
+    ]
+  },
+  {
+    "commit": "c7d8e9f",
+    "author": "Marcus Webb <marcus@example.com>",
+    "date": "2026-08-20T09:30:00Z",
+    "message": "refactor: extract token encoding helpers in TokenValidator",
+    "files_changed": [
+      "src/auth/token_validator.py",
+      "src/auth/auth_service.py"
+    ]
+  },
+  {
+    "commit": "b1c2d3e",
+    "author": "Marcus Webb <marcus@example.com>",
+    "date": "2026-08-18T14:12:00Z",
+    "message": "feat: add LoginController and wire up AuthService",
+    "files_changed": [
+      "src/auth/login_controller.py",
+      "src/auth/auth_service.py",
+      "src/auth/models.py"
+    ]
+  },
+  {
+    "commit": "9f0a1b2",
+    "author": "Priya Natarajan <priya@example.com>",
+    "date": "2026-08-15T10:00:00Z",
+    "message": "chore: scaffold auth module and in-memory UserRepository",
+    "files_changed": [
+      "src/auth/__init__.py",
+      "src/user/user_repository.py",
+      "src/config.py"
+    ]
+  }
+]

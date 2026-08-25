@@ -1,0 +1,15 @@
+[
+  {
+    "id": 482,
+    "title": "Login broken after yesterday's deploy",
+    "status": "open",
+    "created_at": "2026-08-24T08:15:00Z",
+    "reporter": "support-bot",
+    "body": "Multiple users report they cannot log in since yesterday's deploy. Login form submits, then immediately errors out. Credentials are correct — confirmed by resetting a test account and retrying. No changes were made to the login UI. Need root cause ASAP.",
+    "labels": [
+      "bug",
+      "auth",
+      "P1"
+    ]
+  }
+]
